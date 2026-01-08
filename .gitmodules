@@ -1,0 +1,3 @@
+[submodule "components/esp32-sim7600e"]
+	path = components/esp32-sim7600e
+	url = git@github.com:Armisuari/esp32-sim7600e.git
